@@ -1,4 +1,4 @@
-<p align="center">
+<img width="1280" height="720" alt="donut-banner" src="https://github.com/user-attachments/assets/6266ed9f-f8e2-402d-b572-be496dea37af" /><p align="center">
   <img src="donut-banner.jpg" width="680" alt="a pink donut with a bite taken out" />
 </p>
 
