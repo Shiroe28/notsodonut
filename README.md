@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center">
+  <img src="donut-banner.jpg" width="680" alt="a pink donut with a bite taken out" />
+</p>
 
-<!--
-**notsodonut/notsodonut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">hey, i'm donut</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  i leave sprinkles in the code and pair on pull requests.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/notsodonut?tab=repositories">repos</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/notsodonut/Myshopee">myshopee</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/notsodonut/SDCA-IT303-API">school api</a>
+</p>
