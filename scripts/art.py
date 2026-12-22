@@ -434,6 +434,32 @@ def card_api():
                 "node.js · mongodb", "#3fbf62", icon, ("#9b7bff", "#29b6e8"))
 
 
+def card_safeship():
+    # shield with a check mark
+    icon = ('<path d="M63 36l24 9v17c0 16-10 27-24 33-14-6-24-17-24-33V45z" fill="#fff6e9"/>'
+            '<path d="M52 65l8 8 15-16" fill="none" stroke="#2d1434" stroke-opacity=".55" stroke-width="5" '
+            'stroke-linecap="round" stroke-linejoin="round"/>'
+            '<g transform="translate(90 92)">' + donut(10, "pink", seed=51, n_sprinkles=5, shine=False) + "</g>"
+            '<g transform="translate(36 36)"><g class="tw">' + star(5, "#fff") + "</g></g>")
+    return card("safeship mcp", "Shiroe28/safeship-mcp",
+                ["mcp server that catches security", "holes before you ship. co-built."],
+                "typescript", "#3178c6", icon, ("#3fbf62", "#29b6e8"))
+
+
+def card_layoutkit():
+    # little layout grid
+    icon = ('<rect x="38" y="38" width="52" height="52" rx="7" fill="#fff6e9"/>'
+            '<rect x="44" y="44" width="40" height="9" rx="3" fill="#ff7ab8"/>'
+            '<rect x="44" y="57" width="17" height="27" rx="3" fill="#9b7bff"/>'
+            '<rect x="65" y="57" width="19" height="12" rx="3" fill="#29b6e8"/>'
+            '<rect x="65" y="72" width="19" height="12" rx="3" fill="#ffb86b"/>'
+            '<g transform="translate(92 94)">' + donut(10, "vanilla", seed=61, n_sprinkles=5, shine=False) + "</g>"
+            '<g transform="translate(94 36)"><g class="tw" style="animation-delay:.8s">' + star(5, "#fff") + "</g></g>")
+    return card("layoutkit skill", "Shiroe28/layoutkit-skill",
+                ["design a page in your browser,", "then one prompt builds it. co-built."],
+                "javascript", "#f1e05a", icon, ("#ffb86b", "#ff7ab8"))
+
+
 # --------------------------------------------------------------------------- donut dash
 def mug():
     return ('<path d="M14 -30a9 9 0 0 1 0 18" fill="none" stroke="#fff6e9" stroke-width="5"/>'
@@ -640,6 +666,9 @@ if __name__ == "__main__":
                      ("section-stats.svg", lambda: section("baker's high scores")),
                      ("card-myshopee.svg", card_myshopee),
                      ("card-school-api.svg", card_api),
+                     ("section-collab.svg", lambda: section("baked together")),
+                     ("card-safeship.svg", card_safeship),
+                     ("card-layoutkit.svg", card_layoutkit),
                      ("footer.svg", footer),
                      ("donut-dash.svg", donut_dash)]:
         (ASSETS / name).write_text(fn(), encoding="utf-8", newline="\n")
