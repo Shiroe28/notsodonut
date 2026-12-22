@@ -2,20 +2,6 @@
   <img src="assets/header.svg" width="100%" alt="hey, i'm donut. i leave sprinkles in the code and pair on pull requests." />
 </p>
 
-<h2 align="center">hey, i'm donut</h2>
-
-<p align="center">
-  i leave sprinkles in the code and pair on pull requests.
-</p>
-
-<p align="center">
-  <a href="https://github.com/notsodonut?tab=repositories">repos</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/notsodonut/Myshopee">myshopee</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/notsodonut/SDCA-IT303-API">school api</a>
-</p>
-
 <p align="center">
   <img src="assets/section-oven.svg" width="100%" alt="fresh out the oven" />
 </p>
@@ -23,6 +9,15 @@
 <p align="center">
   <a href="https://github.com/notsodonut/Myshopee"><img src="assets/card-myshopee.svg" width="48%" alt="myshopee: my little storefront, where i put my store items and link them out" /></a>
   <a href="https://github.com/notsodonut/SDCA-IT303-API"><img src="assets/card-school-api.svg" width="48%" alt="school api: backend api for IT303, built with node.js and mongodb" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/section-collab.svg" width="100%" alt="baked together" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shiroe28/safeship-mcp"><img src="assets/card-safeship.svg" width="48%" alt="safeship mcp: mcp server that catches security holes before you ship" /></a>
+  <a href="https://github.com/Shiroe28/layoutkit-skill"><img src="assets/card-layoutkit.svg" width="48%" alt="layoutkit skill: design a page in your browser, then one prompt builds it" /></a>
 </p>
 
 <p align="center">
