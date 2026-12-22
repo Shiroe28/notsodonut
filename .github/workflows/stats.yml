@@ -1,0 +1,35 @@
+name: stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/stats.py, scripts/art.py, .github/workflows/stats.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate stats
+        run: python scripts/stats.py
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          # Optional STATS_TOKEN secret (a personal token) also counts private
+          # activity; the built-in GITHUB_TOKEN covers public data.
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update stats [skip ci]"
+            git push
+          fi
